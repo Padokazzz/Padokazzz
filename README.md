@@ -3,7 +3,17 @@
 </p>
 
 
-<p align="center"><sub>Construindo sistemas. Investigando como as peças se conectam.</sub></p>
+<p align="center">
+  <a href="#sobre"><img src="https://img.shields.io/badge/Sobre-0d0d0d?style=for-the-badge&labelColor=0d0d0d&color=0d0d0d" alt="Sobre" /></a>
+  <a href="#tecnologias"><img src="https://img.shields.io/badge/Tecnologias-0d0d0d?style=for-the-badge&labelColor=0d0d0d&color=0d0d0d" alt="Tecnologias" /></a>
+  <a href="#projetos-em-destaque"><img src="https://img.shields.io/badge/Projetos-0d0d0d?style=for-the-badge&labelColor=0d0d0d&color=0d0d0d" alt="Projetos" /></a>
+  <a href="#estudos"><img src="https://img.shields.io/badge/Estudos-0d0d0d?style=for-the-badge&labelColor=0d0d0d&color=0d0d0d" alt="Estudos" /></a>
+  <a href="#contato"><img src="https://img.shields.io/badge/Contato-0d0d0d?style=for-the-badge&labelColor=0d0d0d&color=0d0d0d" alt="Contato" /></a>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3200&pause=900&color=2EE66B&center=true&vCenter=true&width=720&lines=Pensa+comigo%3A+o+que+faz+um+projeto+estar+pronto+de+verdade%3F;Construindo+sistemas.+Investigando+como+as+pe%C3%A7as+se+conectam." alt="Pensa comigo" />
+</p>
 
 ---
 
@@ -63,9 +73,28 @@ PostgreSQL · SQL Server · MySQL · Redis · Docker · AWS · Git · GitHub · 
 
 </details>
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Padokazzz&show_icons=true&hide_border=true&bg_color=0a0614&title_color=2ee66b&text_color=ffffff&icon_color=e01e2b" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Padokazzz&layout=compact&hide_border=true&bg_color=0a0614&title_color=2ee66b&text_color=ffffff" alt="Top linguagens" />
+</p>
+
 ## Projetos em destaque
 
 Projetos selecionados por representarem diferentes aspectos do meu trabalho: desenvolvimento full stack, APIs, automação, organização de dados e ferramentas de linha de comando.
+
+<p align="center">
+  <a href="https://github.com/Padokazzz/FinTrack"><img src="project-01.svg" width="49%" alt="01 FinTrack" /></a>
+  <a href="https://github.com/Padokazzz/Portfolio"><img src="project-02.svg" width="49%" alt="02 Portfolio" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Padokazzz/job-hunter"><img src="project-03.svg" width="49%" alt="03 Job Hunter" /></a>
+  <a href="https://github.com/Padokazzz/mtg-proxy-printer"><img src="project-04.svg" width="49%" alt="04 MTG Proxy Printer" /></a>
+</p>
+
+<details>
+<summary><strong>Detalhes dos projetos</strong></summary>
+
+<br />
 
 ### 01. [FinTrack](https://github.com/Padokazzz/FinTrack) · [Frontend](https://github.com/Padokazzz/fintrack-web)
 
@@ -92,6 +121,8 @@ Ferramenta para coletar e organizar vagas de tecnologia de diferentes fontes, ca
 <sub>Python · Pillow · ReportLab · PyYAML · CLI</sub>
 
 Ferramenta de linha de comando que transforma listas de cartas em PDFs para playtesting, com configuração por YAML, cache local de imagens e opções de impressão.
+
+</details>
 
 ## Estudos
 
