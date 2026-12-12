@@ -1,14 +1,7 @@
 <p align="center">
-  <img src="profile-header-v2.svg" width="100%" alt="Leonardo Padilha | Full Stack Developer" />
+  <img src="profile-header-v3.svg" width="100%" alt="Leonardo Padilha | Full Stack Developer" />
 </p>
 
-<p align="center">
-  <a href="#sobre"><img src="https://img.shields.io/badge/Sobre-000000?style=for-the-badge&labelColor=000000&color=0d0d0d" alt="Sobre" /></a>
-  <a href="#tecnologias"><img src="https://img.shields.io/badge/Tecnologias-000000?style=for-the-badge&labelColor=000000&color=0d0d0d" alt="Tecnologias" /></a>
-  <a href="#projetos-em-destaque"><img src="https://img.shields.io/badge/Projetos-000000?style=for-the-badge&labelColor=000000&color=0d0d0d" alt="Projetos" /></a>
-  <a href="#estudos"><img src="https://img.shields.io/badge/Estudos-000000?style=for-the-badge&labelColor=000000&color=0d0d0d" alt="Estudos" /></a>
-  <a href="#contato"><img src="https://img.shields.io/badge/Contato-000000?style=for-the-badge&labelColor=000000&color=0d0d0d" alt="Contato" /></a>
-</p>
 
 <p align="center"><sub>Construindo sistemas. Investigando como as peças se conectam.</sub></p>
 
