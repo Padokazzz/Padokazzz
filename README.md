@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile-header-v3.svg" width="100%" alt="Leonardo Padilha | Full Stack Developer" />
+  <img src="profile-header-v4.svg" width="100%" alt="Leonardo Padilha | Full Stack Developer" />
 </p>
 
 
