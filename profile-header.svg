@@ -1,49 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-<title id="title">PADOKAZZZ | Cyber tribal software engineering</title>
-<desc id="desc">An original cyber-tribal sigil built from geometric paths, circuit traces and nodes, paired with a dark technical identity.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">Leonardo Padilha | Full Stack Developer</title>
+<desc id="desc">Gothic dark header in black, red, green and purple, with a fat black cat with green eyes and red dragon wings on a crescent moon, a subtle dark sphere, music notes and tribal linework.</desc>
 <defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050706"/><stop offset=".55" stop-color="#0b100e"/><stop offset="1" stop-color="#100b13"/></linearGradient>
-  <radialGradient id="aura"><stop stop-color="#8c50bd" stop-opacity=".23"/><stop offset=".55" stop-color="#78a84b" stop-opacity=".07"/><stop offset="1" stop-color="#050706" stop-opacity="0"/></radialGradient>
-  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#9db39a" stroke-opacity=".055"/></pattern>
-  <pattern id="scan" width="3" height="3" patternUnits="userSpaceOnUse"><path d="M0 0H3" stroke="#fff" stroke-opacity=".025"/></pattern>
-  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#000000"/><stop offset=".55" stop-color="#12081f"/><stop offset="1" stop-color="#000000"/>
+  </linearGradient>
+  <radialGradient id="aura"><stop stop-color="#7b2cbf" stop-opacity=".35"/><stop offset=".6" stop-color="#1a7a3c" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  <linearGradient id="wing" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e01e2b"/><stop offset="1" stop-color="#3a0510"/></linearGradient>
 </defs>
-<rect width="1200" height="360" fill="url(#bg)"/><rect width="1200" height="360" fill="url(#grid)"/><rect width="1200" height="360" fill="url(#scan)"/>
-<ellipse cx="830" cy="178" rx="270" ry="230" fill="url(#aura)"/>
-<g fill="none" stroke="#9bb27b" stroke-opacity=".35" stroke-width="1">
-<path d="M30 48H300L326 74H390M30 312H280L304 288H370M1170 48H1000L976 72H930M1170 312H1020L996 288H940"/>
-<path d="M30 48V72M30 288V312M1170 48V72M1170 288V312"/>
-<path d="M70 180H290L320 150H410M1130 180H1010L980 150H950" stroke-dasharray="3 7"/>
+<rect width="1200" height="420" fill="url(#bg)"/>
+<ellipse cx="600" cy="150" rx="340" ry="190" fill="url(#aura)"/>
+<!-- gothic arches -->
+<g fill="none" stroke="#7b2cbf" stroke-opacity=".55" stroke-width="2">
+  <path d="M70 420 V170 Q70 70 150 30 Q230 70 230 170 V420"/>
+  <path d="M970 420 V170 Q970 70 1050 30 Q1130 70 1130 170 V420"/>
+  <path d="M110 420 V190 Q110 110 150 80 Q190 110 190 190 V420" stroke-opacity=".3"/>
+  <path d="M1010 420 V190 Q1010 110 1050 80 Q1090 110 1090 190 V420" stroke-opacity=".3"/>
 </g>
-<g fill="#9bb27b" opacity=".7"><circle cx="290" cy="180" r="2"/><circle cx="410" cy="150" r="2"/><circle cx="950" cy="150" r="2"/><circle cx="1010" cy="180" r="2"/></g>
-<!-- custom sigil: interlocking paths inspired by tribal geometry and circuit topology -->
-<g transform="translate(790 178)" fill="none" stroke-linecap="square" stroke-linejoin="miter">
- <circle r="132" stroke="#9bb27b" stroke-opacity=".19" stroke-width="1"/>
- <circle r="113" stroke="#9b63c0" stroke-opacity=".38" stroke-width="1" stroke-dasharray="2 8"/>
- <path d="M0-151V-116M0 116V151M-151 0H-116M116 0H151" stroke="#b0c28b" stroke-width="2" opacity=".7"/>
- <path d="M0-112L23-77L60-94L48-52L91-32L62 0L91 32L48 52L60 94L23 77L0 112L-23 77L-60 94L-48 52L-91 32L-62 0L-91-32L-48-52L-60-94L-23-77Z" stroke="#b6c69a" stroke-width="2.3" filter="url(#glow)"/>
- <path d="M0-86L17-43L54-58L38-20L76 0L38 20L54 58L17 43L0 86L-17 43L-54 58L-38 20L-76 0L-38-20L-54-58L-17-43Z" stroke="#9b63c0" stroke-width="1.6"/>
- <path d="M0-112V-48L-24-24L0 0L24-24L0-48M0 112V48L-24 24L0 0L24 24L0 48M-112 0H-48L-24-24M112 0H48L24-24" stroke="#b6c69a" stroke-width="1.4"/>
- <path d="M-62-62L-30-50L-18-18L-50-30ZM62-62L30-50L18-18L50-30ZM-62 62L-30 50L-18 18L-50 30ZM62 62L30 50L18 18L50 30Z" stroke="#9bb27b" stroke-width="1.4"/>
- <path d="M0-28L28 0L0 28L-28 0Z" stroke="#c7a0df" stroke-width="2.2"/>
- <circle r="5" fill="#b88bd4" stroke="none" filter="url(#glow)"/>
- <g stroke="#9bb27b" stroke-width="1.5"><path d="M-132-82L-105-82L-91-68M132-82L105-82L91-68M-132 82L-105 82L-91 68M132 82L105 82L91 68"/></g>
- <g fill="#b6c69a" stroke="none"><circle cx="0" cy="-151" r="3"/><circle cy="151" r="3"/><circle cx="-151" r="3"/><circle cx="151" r="3"/></g>
+<!-- tribal linework -->
+<g fill="none" stroke="#2ee66b" stroke-opacity=".5" stroke-width="2" stroke-linecap="round">
+  <path d="M40 390 q60 -28 120 0 q60 28 120 0"/><path d="M920 390 q60 -28 120 0 q60 28 120 0"/>
+  <path d="M40 405 q60 -28 120 0 q60 28 120 0" stroke="#e01e2b" stroke-opacity=".45"/>
+  <path d="M920 405 q60 -28 120 0 q60 28 120 0" stroke="#e01e2b" stroke-opacity=".45"/>
 </g>
-<g font-family="monospace">
- <text x="76" y="91" fill="#9bb27b" font-size="11" letter-spacing="3">INDEPENDENT SYSTEMS / FIELD NOTES 001</text>
- <text x="72" y="190" fill="#e3e5dc" font-family="Arial,Helvetica,sans-serif" font-size="51" font-weight="700" letter-spacing="4">PADOKAZZZ</text>
- <path d="M76 207H460" stroke="#9bb27b" stroke-width="2"/>
- <text x="78" y="240" fill="#b88bd4" font-size="15" letter-spacing="4">FULL STACK DEVELOPER</text>
- <text x="78" y="270" fill="#9aa69a" font-size="11" letter-spacing="1.5">C# / .NET  ·  TYPESCRIPT  ·  REACT  ·  PYTHON</text>
- <text x="78" y="322" fill="#758274" font-size="10" letter-spacing="2">BUILD SYSTEMS. TRACE CONNECTIONS. BREAK PATTERNS.</text>
- <text x="1032" y="112" fill="#9bb27b" font-size="10" letter-spacing="2">CORE STACK</text>
- <text x="1032" y="143" fill="#c8d0bf" font-size="12">REACT / NEXT</text>
- <text x="1032" y="169" fill="#c8d0bf" font-size="12">C# / .NET</text>
- <text x="1032" y="195" fill="#c8d0bf" font-size="12">NODE / PYTHON</text>
- <text x="1032" y="221" fill="#c8d0bf" font-size="12">SQL / REDIS</text>
- <text x="1032" y="247" fill="#c8d0bf" font-size="12">DOCKER / AWS</text>
- <text x="1032" y="292" fill="#b88bd4" font-size="10" letter-spacing="2">CODE IS THE INTERFACE</text>
+<!-- crescent moon -->
+<path d="M668 118 a62 62 0 1 1 -52 -84 a50 50 0 1 0 52 84z" fill="#2ee66b" opacity=".9"/>
+<!-- dragon wings -->
+<g fill="url(#wing)" stroke="#000" stroke-width="2">
+  <path d="M548 128 L452 62 L478 118 L430 92 L472 150 L438 142 L520 190 Z"/>
+  <path d="M652 128 L748 62 L722 118 L770 92 L728 150 L762 142 L680 190 Z"/>
 </g>
-<rect x="1" y="1" width="1198" height="358" fill="none" stroke="#9bb27b" stroke-opacity=".28"/>
+<!-- fat black cat -->
+<g>
+  <ellipse cx="600" cy="176" rx="58" ry="46" fill="#0a0a0a" stroke="#2a2a2a"/>
+  <circle cx="600" cy="122" r="42" fill="#0a0a0a" stroke="#2a2a2a"/>
+  <path d="M568 94 L560 58 L592 82 Z" fill="#0a0a0a" stroke="#2a2a2a"/>
+  <path d="M632 94 L640 58 L608 82 Z" fill="#0a0a0a" stroke="#2a2a2a"/>
+  <path d="M572 88 L568 68 L586 80 Z" fill="#e01e2b" opacity=".8"/>
+  <path d="M628 88 L632 68 L614 80 Z" fill="#e01e2b" opacity=".8"/>
+  <ellipse cx="584" cy="120" rx="8" ry="11" fill="#2ee66b"/>
+  <ellipse cx="616" cy="120" rx="8" ry="11" fill="#2ee66b"/>
+  <circle cx="584" cy="120" r="3" fill="#000"/><circle cx="616" cy="120" r="3" fill="#000"/>
+  <path d="M594 136 h12 l-6 7 z" fill="#e01e2b"/>
+  <path d="M586 150 q14 8 28 0" fill="none" stroke="#7b2cbf" stroke-width="2" stroke-linecap="round"/>
+  <path d="M654 196 q54 10 44 -34" fill="none" stroke="#0a0a0a" stroke-width="14" stroke-linecap="round"/>
+</g>
+<!-- subtle sphere / pokeball detail -->
+<g transform="translate(742 196)">
+  <circle r="26" fill="#111" stroke="#7b2cbf" stroke-width="2"/>
+  <path d="M-26 0 a26 26 0 0 1 52 0 z" fill="#e01e2b"/>
+  <rect x="-26" y="-3" width="52" height="6" fill="#000"/>
+  <circle r="8" fill="#000" stroke="#2ee66b" stroke-width="2"/><circle r="3.5" fill="#2ee66b"/>
+</g>
+<!-- music notes -->
+<g fill="#7b2cbf" font-family="Georgia, serif" font-size="34">
+  <text x="438" y="232">♪</text><text x="472" y="258" fill="#2ee66b" font-size="26">♫</text>
+  <text x="724" y="258" fill="#e01e2b" font-size="26">♪</text>
+</g>
+<text x="600" y="298" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" fill="#ffffff">Leonardo Padilha</text>
+<text x="600" y="336" text-anchor="middle" font-family="Verdana, sans-serif" font-size="21" letter-spacing="3" fill="#2ee66b">FULL STACK DEVELOPER</text>
+<text x="600" y="368" text-anchor="middle" font-family="Verdana, sans-serif" font-size="17" fill="#c9a7eb">C#/.NET · TypeScript · React · SQL</text>
+<rect x="470" y="382" width="260" height="3" fill="#e01e2b"/>
 </svg>
