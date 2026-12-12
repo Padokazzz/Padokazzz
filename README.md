@@ -3,12 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="https://www.leonardopadilha.com">PORTFÓLIO</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/leonardo-padilha-kawashaki/">LINKEDIN</a>
-  &nbsp;·&nbsp;
-  <a href="mailto:padilhakawashakil@gmail.com">EMAIL</a>
+  <a href="#sobre"><img src="https://img.shields.io/badge/Sobre-000000?style=for-the-badge&labelColor=000000&color=7b2cbf" alt="Sobre" /></a>
+  <a href="#tecnologias"><img src="https://img.shields.io/badge/Tecnologias-000000?style=for-the-badge&labelColor=000000&color=1a7a3c" alt="Tecnologias" /></a>
+  <a href="#projetos-em-destaque"><img src="https://img.shields.io/badge/Projetos-000000?style=for-the-badge&labelColor=000000&color=e01e2b" alt="Projetos" /></a>
+  <a href="#estudos"><img src="https://img.shields.io/badge/Estudos-000000?style=for-the-badge&labelColor=000000&color=7b2cbf" alt="Estudos" /></a>
+  <a href="#contato"><img src="https://img.shields.io/badge/Contato-000000?style=for-the-badge&labelColor=000000&color=1a7a3c" alt="Contato" /></a>
 </p>
+
+<p align="center"><sub>Construindo sistemas. Investigando como as peças se conectam.</sub></p>
 
 ---
 
@@ -20,29 +22,53 @@ Trabalho entre frontend e backend, com atenção especial às partes que mantêm
 
 Minha stack principal envolve **C#/.NET, TypeScript, React e SQL**. Também desenvolvo com Node.js, Python e Flutter.
 
-Atualmente, estou aprofundando meus estudos em arquitetura de software, sistemas distribuídos, mensageria, observabilidade e engenharia backend.
+<details>
+<summary><strong>Mais sobre mim</strong></summary>
+
+<br />
+
+Fora do código, eu gosto de música, arte e de questionar como as coisas funcionam — inclusive as que todo mundo aceita sem pensar. É esse olhar que eu levo para os sistemas que construo: entender as peças antes de juntar tudo.
+
+</details>
 
 ## Tecnologias
 
-**Frontend**
+**Stack principal**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css" alt="React, Next.js, TypeScript, JavaScript, HTML e CSS" />
+  <img src="https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=csharp&logoColor=2ee66b" alt="C#" />
+  <img src="https://img.shields.io/badge/.NET-000000?style=for-the-badge&logo=dotnet&logoColor=7b2cbf" alt=".NET" />
+  <img src="https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=2ee66b" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=2ee66b" alt="React" />
+  <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge&logo=postgresql&logoColor=e01e2b" alt="SQL" />
 </p>
 
-**Backend**
+<details>
+<summary><strong>Frontend</strong></summary>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,python" alt="C#, .NET, Node.js e Python" />
-</p>
+<br />
 
-**Dados e infraestrutura**
+React · Next.js · TypeScript · JavaScript · HTML · CSS · Flutter · Dart
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,aws,git,github" alt="PostgreSQL, MySQL, Redis, Docker, AWS, Git e GitHub" />
-</p>
+</details>
 
-**Outras experiências:** Flutter, Dart, SQL Server, SignalR, WebSockets, WebRTC, REST APIs e integrações de terceiros.
+<details>
+<summary><strong>Backend</strong></summary>
+
+<br />
+
+C# · .NET · ASP.NET Core · Node.js · Python · REST APIs · SignalR · WebSockets · WebRTC
+
+</details>
+
+<details>
+<summary><strong>Dados e infraestrutura</strong></summary>
+
+<br />
+
+PostgreSQL · SQL Server · MySQL · Redis · Docker · AWS · Git · GitHub · CI/CD
+
+</details>
 
 ## Projetos em destaque
 
@@ -74,10 +100,10 @@ Ferramenta para coletar e organizar vagas de tecnologia de diferentes fontes, ca
 
 Ferramenta de linha de comando que transforma listas de cartas em PDFs para playtesting, com configuração por YAML, cache local de imagens e opções de impressão.
 
-## No que estou trabalhando
+## Estudos
 
 - Aprofundamento em arquitetura de aplicações e sistemas distribuídos.
-- Comunicação assíncrona com RabbitMQ e Kafka.
+- Estudando comunicação assíncrona com RabbitMQ e Kafka.
 - Resiliência, observabilidade e testes de integração.
 - Containers e automação de pipelines com CI/CD.
 
