@@ -60,7 +60,7 @@ React · Next.js · TypeScript · JavaScript · HTML · CSS · Flutter · Dart
 
 <br />
 
-C# · .NET · ASP.NET Core · Node.js · Python · REST APIs · SignalR · WebSockets · WebRTC
+C# · .NET · ASP.NET Core · Node.js · Python · REST APIs · RabbitMQ · Workers · SignalR · WebSockets · WebRTC
 
 </details>
 
@@ -69,7 +69,7 @@ C# · .NET · ASP.NET Core · Node.js · Python · REST APIs · SignalR · WebSo
 
 <br />
 
-PostgreSQL · SQL Server · MySQL · Redis · Docker · AWS · Git · GitHub · CI/CD
+PostgreSQL · SQL Server · MySQL · Docker · Oracle Cloud · Render · Neon · CloudAMQP · Git · GitHub · CI/CD
 
 </details>
 
@@ -98,9 +98,9 @@ Projetos selecionados por representarem diferentes aspectos do meu trabalho: des
 
 ### 01. [FinTrack](https://github.com/Padokazzz/FinTrack) · [Frontend](https://github.com/Padokazzz/fintrack-web)
 
-<sub>C# · ASP.NET Core · EF Core · PostgreSQL · JWT · React · TypeScript</sub>
+<sub>C# · ASP.NET Core · EF Core · PostgreSQL · RabbitMQ · Worker · JWT · React · TypeScript · Docker</sub>
 
-Aplicação de gestão financeira pessoal dividida entre uma API REST em .NET e uma interface React. O projeto explora separação de responsabilidades, autenticação, autorização por usuário, validação, persistência e integração entre frontend e backend.
+Aplicação de gestão financeira pessoal dividida entre uma API REST em .NET, uma interface React e um worker separado que processa tarefas em segundo plano consumindo uma fila RabbitMQ. Em produção: API e frontend no Render, PostgreSQL no Neon, fila no CloudAMQP com TLS e worker rodando em uma VPS da Oracle Cloud. O projeto explora separação de responsabilidades, autenticação, autorização por usuário, validação, persistência, comunicação assíncrona e integração entre frontend e backend.
 
 ### 02. [Portfolio](https://github.com/Padokazzz/Portfolio)
 
@@ -127,7 +127,7 @@ Ferramenta de linha de comando que transforma listas de cartas em PDFs para play
 ## Estudos
 
 - Aprofundamento em arquitetura de aplicações e sistemas distribuídos.
-- Estudando comunicação assíncrona com RabbitMQ e Kafka.
+- Comunicação assíncrona com RabbitMQ aplicada no FinTrack (worker separado em produção); estudando Kafka.
 - Resiliência, observabilidade e testes de integração.
 - Containers e automação de pipelines com CI/CD.
 
