@@ -80,7 +80,7 @@ PostgreSQL · SQL Server · MySQL · Docker · Oracle Cloud · Render · Neon ·
 
 ## Projetos em destaque
 
-Projetos selecionados por representarem diferentes aspectos do meu trabalho: desenvolvimento full stack, APIs, automação, organização de dados e ferramentas de linha de comando.
+Projetos selecionados por representarem diferentes aspectos do meu trabalho: desenvolvimento full stack, APIs, automação, infraestrutura e ferramentas de linha de comando.
 
 <p align="center">
   <a href="https://github.com/Padokazzz/FinTrack"><img src="project-01.svg" width="49%" alt="01 FinTrack" /></a>
@@ -89,6 +89,9 @@ Projetos selecionados por representarem diferentes aspectos do meu trabalho: des
 <p align="center">
   <a href="https://github.com/Padokazzz/job-hunter"><img src="project-03.svg" width="49%" alt="03 Job Hunter" /></a>
   <a href="https://github.com/Padokazzz/mtg-proxy-printer"><img src="project-04.svg" width="49%" alt="04 MTG Proxy Printer" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Padokazzz/homelab-panel"><img src="project-05.svg" width="49%" alt="05 Homelab Panel" /></a>
 </p>
 
 <details>
@@ -121,6 +124,12 @@ Ferramenta para coletar e organizar vagas de tecnologia de diferentes fontes, ca
 <sub>Python · Pillow · ReportLab · PyYAML · CLI</sub>
 
 Ferramenta de linha de comando que transforma listas de cartas em PDFs para playtesting, com configuração por YAML, cache local de imagens e opções de impressão.
+
+### 05. [Homelab Panel](https://github.com/Padokazzz/homelab-panel)
+
+<sub>C# · ASP.NET Core · React · TypeScript · SQLite · SSE · Docker · GitHub Actions · GHCR · Tailscale</sub>
+
+Painel próprio de monitoramento e gerenciamento do meu homelab, que roda num notebook Positivo com 1,8 GiB de RAM e Debian. Métricas em tempo real via SSE, controle de containers com lista fechada de ações, login com auditoria e acesso remoto só pela rede privada do Tailscale, sem porta aberta no roteador. O CI/CD é completo: merge na main roda os testes, publica a imagem no GHCR e o servidor se atualiza sozinho em até 5 minutos.
 
 </details>
 
